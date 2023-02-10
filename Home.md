@@ -48,4 +48,17 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
 opret API nøgler til de organisationer der skal eksporteres udstyr fra. Nøglerne behøver kun læseadgang. En API nøgle ligner et uuid. fx `38af78ce-5079-4bca-9e0d-8b03398db740`
 
 # node-red
-Importer 
+Importer `nodered-flow.json` fra dette repo i node-red. Det ser sådan her ud. Åben `Configuration` noden
+![image](https://user-images.githubusercontent.com/1478704/218124841-4eb5b35d-a3e8-4987-bbf1-12ab5666f8b3.png)
+
+Indsæt url til os2iot instans i api.base_url. Indsæt api nøgle fra os2iot bed bullerby, og ret lige navnet til noget andet også - ingen bor i Bullerby.
+Der kan indsættes yderligere api nøgle hvis der er behov. (hvis man gerne vil eksportere fra flere organisationer)
+![image](https://user-images.githubusercontent.com/1478704/218126231-566aa7b1-eed0-40f2-b237-71bcf3d858eb.png)
+
+Til sidst skal adgangen til databasen konfigureres. Åben en af database noderne:
+![image](https://user-images.githubusercontent.com/1478704/218127458-a9d5ffd3-f9b3-4ad8-a83c-576c5dbd289f.png)
+
+og udfyld med det der passer til din database:
+![image](https://user-images.githubusercontent.com/1478704/218127746-c527a98f-4342-463a-9b20-087b61c0488e.png)
+
+
