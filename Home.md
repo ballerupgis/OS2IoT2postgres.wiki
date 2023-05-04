@@ -59,7 +59,7 @@ Der kan indsættes yderligere api nøgle hvis der er behov. (hvis man gerne vil 
 Til sidst skal adgangen til databasen konfigureres. Åben en af database noderne:
 ![image](https://user-images.githubusercontent.com/1478704/218127458-a9d5ffd3-f9b3-4ad8-a83c-576c5dbd289f.png)
 
-og udfyld med det der passer til din database:
+Udfyld med det der passer til din database:
 ![image](https://user-images.githubusercontent.com/1478704/218127746-c527a98f-4342-463a-9b20-087b61c0488e.png)
 
 
