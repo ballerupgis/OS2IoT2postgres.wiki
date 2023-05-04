@@ -45,7 +45,7 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
 
 # OS2iot
 
-opret API nøgler til de organisationer der skal eksporteres udstyr fra. Nøglerne behøver kun læseadgang. En API nøgle ligner et uuid. fx `38af78ce-5079-4bca-9e0d-8b03398db740`
+opret API nøgler [her](https://portal.os2iot.gate21.dk/admin/api-key) til de organisationer der skal eksporteres udstyr fra. Nøglerne behøver kun læseadgang. En API nøgle ligner et uuid. fx `38af78ce-5079-4bca-9e0d-8b03398db740`
 
 # node-red
 Importer `nodered-flow.json` fra dette repo i node-red. Det ser sådan her ud. Åben `Configuration` noden
