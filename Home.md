@@ -51,7 +51,7 @@ opret API nøgler [her](https://portal.os2iot.gate21.dk/admin/api-key) til de or
 Importer `nodered-flow.json` fra dette repo i node-red. Det ser sådan her ud. Åben `Configuration` noden
 ![image](https://user-images.githubusercontent.com/1478704/218124841-4eb5b35d-a3e8-4987-bbf1-12ab5666f8b3.png)
 
-Indsæt url til os2iot instans i api.base_url. Indsæt api nøgle fra os2iot bed bullerby, og ret lige navnet til noget andet også - ingen bor i Bullerby.
+Indsæt url til os2iot instans i api.base_url. Indsæt api nøgle fra os2iot ved bullerby, og ret lige navnet til noget andet også - ingen bor i Bullerby.
 Der kan indsættes yderligere api nøgle hvis der er behov. (hvis man gerne vil eksportere fra flere organisationer)
 ![image](https://user-images.githubusercontent.com/1478704/218126231-566aa7b1-eed0-40f2-b237-71bcf3d858eb.png)
 
