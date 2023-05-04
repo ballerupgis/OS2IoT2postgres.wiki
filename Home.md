@@ -53,6 +53,7 @@ Importer `nodered-flow.json` fra dette repo i node-red. Det ser sådan her ud. �
 
 Indsæt url til os2iot instans i api.base_url. Indsæt api nøgle fra os2iot ved bullerby, og ret lige navnet til noget andet også - ingen bor i Bullerby.
 Der kan indsættes yderligere api nøgle hvis der er behov. (hvis man gerne vil eksportere fra flere organisationer)
+
 ![image](https://user-images.githubusercontent.com/1478704/218126231-566aa7b1-eed0-40f2-b237-71bcf3d858eb.png)
 
 Til sidst skal adgangen til databasen konfigureres. Åben en af database noderne:
