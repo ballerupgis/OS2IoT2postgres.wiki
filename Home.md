@@ -48,6 +48,23 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
 opret API nøgler [her](https://portal.os2iot.gate21.dk/admin/api-key) til de organisationer der skal eksporteres udstyr fra. Nøglerne behøver kun læseadgang. En API nøgle ligner et uuid. fx `38af78ce-5079-4bca-9e0d-8b03398db740`
 
 # node-red
+## installer en fungerende version af `node-red-contrib-postgres-multi`
+
+I node-red bruger vi noden `node-red-contrib-postgres-multi`
+men den er ikke opdateret i npm, og virker derfor ikke
+
+fix:
+```
+git clone https://github.com/BruceFletcher/node-red-contrib-postgres-multi
+cd node-red-contrib-postgres-multi/
+npm pack
+```
+nu har du en fil `node-red-contrib-postgres-multi-0.2.0.tgz`
+
+den kan importeres i node-red:
+![image](https://user-images.githubusercontent.com/1478704/236916351-a3eb6f81-bd67-43a3-a0ef-2239e2ddf571.png)
+
+## indlæs flow fra repo
 Importer `nodered-flow.json` fra dette repo i node-red. Det ser sådan her ud. Åben `Configuration` noden
 ![image](https://user-images.githubusercontent.com/1478704/218124841-4eb5b35d-a3e8-4987-bbf1-12ab5666f8b3.png)
 
