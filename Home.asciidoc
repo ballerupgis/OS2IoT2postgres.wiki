@@ -43,8 +43,7 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
         CREATE INDEX devices_app_id_idx ON public.devices USING btree (app_id);
         CREATE INDEX devices_owner_idx ON public.devices USING btree (owner);
 
-Opret trigger-function til generering af points fra lat & lon
-
+```sql
 
 -- LAV POINT UD FRA lat og lon --
 CREATE OR REPLACE FUNCTION <skema-navn>.function_update()
@@ -58,12 +57,13 @@ END;
 $function$
 ;
 
---TILFØJ POINTS TRIGGER --
 create trigger nytpoint before
 insert
     on
     <skema-navn>.<tabelnavn> for each row execute procedure <skema-navn>.function_update()
 
+
+```
 
 ### UDLÅN - view til hver kommune/organisation
 
