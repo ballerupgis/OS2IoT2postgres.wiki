@@ -43,27 +43,6 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
         CREATE INDEX devices_app_id_idx ON public.devices USING btree (app_id);
         CREATE INDEX devices_owner_idx ON public.devices USING btree (owner);
 
-```sql
-
--- LAV POINT UD FRA lat og lon --
-CREATE OR REPLACE FUNCTION <skema-navn>.function_update()
- RETURNS trigger
- LANGUAGE plpgsql
-AS $function$
-BEGIN
-new.geom := ST_SetSRID(ST_MakePoint(new.lon, new.lat), 4326);
-RETURN new;
-END;
-$function$
-;
-
-create trigger nytpoint before
-insert
-    on
-    <skema-navn>.<tabelnavn> for each row execute procedure <skema-navn>.function_update()
-
-
-```
 
 ### UDLÅN - view til hver kommune/organisation
 
