@@ -125,7 +125,7 @@ ALTER TABLE install.<kommunenavn_view> OWNER TO postgres;
 GRANT ALL ON TABLE install.<kommunenavn_view> TO postgres;
 GRANT SELECT ON TABLE install.<kommunenavn_view> TO install_readonly;
 
--- LAV POINT UD FRA lat og lon --
+-- LAV POINT UD FRA lat og lon (HVIS IKKE ALLEREDE LAVET TIDLIGERE OPPE) --
 CREATE OR REPLACE FUNCTION <skema-navn>.function_update()
  RETURNS trigger
  LANGUAGE plpgsql
