@@ -46,6 +46,29 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
 Opret trigger-function til generering af points fra lat & lon
 
 
+-- LAV POINT UD FRA lat og lon --
+CREATE OR REPLACE FUNCTION <skema-navn>.function_update()
+ RETURNS trigger
+ LANGUAGE plpgsql
+AS $function$
+BEGIN
+new.geom := ST_SetSRID(ST_MakePoint(new.lon, new.lat), 4326);
+RETURN new;
+END;
+$function$
+;
+
+--TILFØJ POINTS TRIGGER --
+create trigger nytpoint before
+insert
+    on
+    <skema-navn>.<tabelnavn> for each row execute procedure <skema-navn>.function_update()
+
+
+```
+
+
+
 ### UDLÅN - view til hver kommune/organisation
 
 
@@ -74,27 +97,6 @@ AS SELECT sensor_data.id,
 ALTER TABLE install.<kommunenavn_view> OWNER TO postgres;
 GRANT ALL ON TABLE install.<kommunenavn_view> TO postgres;
 GRANT SELECT ON TABLE install.<kommunenavn_view> TO install_readonly;
-
--- LAV POINT UD FRA lat og lon --
-CREATE OR REPLACE FUNCTION <skema-navn>.function_update()
- RETURNS trigger
- LANGUAGE plpgsql
-AS $function$
-BEGIN
-new.geom := ST_SetSRID(ST_MakePoint(new.lon, new.lat), 4326);
-RETURN new;
-END;
-$function$
-;
-
---TILFØJ POINTS TRIGGER --
-create trigger nytpoint before
-insert
-    on
-    <skemae-navn>.<tabelnavn> for each row execute procedure <skema-navn>.function_update()
-
-
-```
 
 **Rens data før det udgives: F.eks:**
 delete from sensor_data where kommune = 'Høje Taastrup' and case_ = 'indeklima';
