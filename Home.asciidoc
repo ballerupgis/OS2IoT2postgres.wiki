@@ -65,14 +65,8 @@ insert
     <skema-navn>.<tabelnavn> for each row execute procedure <skema-navn>.function_update()
 
 
-```
-
-
-
 ### UDLÅN - view til hver kommune/organisation
 
-
-```sql
 
 -- OBS: <kommunenavn-som-skrevet på os2-iot> skal kun have fornavnet med stort forbogstav - f.eks. Albertslund eller Høje Tåstrup
 <br>
