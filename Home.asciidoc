@@ -104,6 +104,11 @@ ALTER TABLE install.<kommunenavn_view> OWNER TO postgres;
 GRANT ALL ON TABLE install.<kommunenavn_view> TO postgres;
 GRANT SELECT ON TABLE install.<kommunenavn_view> TO install_readonly;
 
+```
+
+```sql
+
+
 -- LAV POINT UD FRA lat og lon (HVIS IKKE ALLEREDE LAVET TIDLIGERE OPPE) --
 CREATE OR REPLACE FUNCTION <skema-navn>.function_update()
  RETURNS trigger
@@ -127,6 +132,7 @@ insert
 **Rens data før det udgives: F.eks:**
 delete from sensor_data where kommune = 'Høje Taastrup' and case_ = 'indeklima';
 
+```
 
 
 # OS2iot
