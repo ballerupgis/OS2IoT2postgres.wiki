@@ -20,6 +20,7 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
             last_seen_at timestamptz NULL,
             "owner" varchar NOT NULL,
             updated timestamptz NULL,
+            geom geometry NULL,
             CONSTRAINT gateways_pk PRIMARY KEY (id, owner)
         );
         CREATE INDEX gateways_owner_idx ON public.gateways USING btree (owner);
@@ -38,6 +39,7 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
             device_status_battery float4 NULL,
             "owner" varchar NOT NULL,
             updated timestamptz NULL,
+            geom geometry NULL,
             CONSTRAINT devices_pk PRIMARY KEY (id, owner)
         );
         CREATE INDEX devices_app_id_idx ON public.devices USING btree (app_id);
