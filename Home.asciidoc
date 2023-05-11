@@ -47,37 +47,6 @@ Opret tabeller som vist herunder. Opret en rolle der kan skrive til tabellerne.
 ### UDLÅN - view til hver kommune/organisation
 
 
--- OBS: <kommunenavn-som-skrevet på os2-iot> skal kun have fornavnet med stort forbogstav - f.eks. Albertslund eller Høje Tåstrup
-<br>
-
-CREATE OR REPLACE VIEW install.<kommunenavn_view>
-AS SELECT sensor_data.id,
-    sensor_data.devnavn,
-    sensor_data.deveui,
-    sensor_data.kommune,
-    sensor_data.case_,
-    sensor_data.beskrivelse_placering,
-    sensor_data.lon,
-    sensor_data.lat,
-    sensor_data.geom,
-    sensor_data.ts,
-    sensor_data.data
-   FROM install.sensor_data
-  WHERE sensor_data.kommune::text = '<kommunenavn-som-skrevet på os2-iot>'::text;
-<br>
--- Permissions
-
-ALTER TABLE install.<kommunenavn_view> OWNER TO postgres;
-GRANT ALL ON TABLE install.<kommunenavn_view> TO postgres;
-GRANT SELECT ON TABLE install.<kommunenavn_view> TO install_readonly;
-
-**Rens data før det udgives: F.eks:**
-delete from sensor_data where kommune = 'Høje Taastrup' and case_ = 'indeklima';
-
-
-### UDLÅN - view til hver kommune/organisation
-
-
 ```sql
 
 -- OBS: <kommunenavn-som-skrevet på os2-iot> skal kun have fornavnet med stort forbogstav - f.eks. Albertslund eller Høje Tåstrup
